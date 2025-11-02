@@ -1,0 +1,71 @@
+body
+{
+font-family:arial;
+
+}
+.container{
+    width:800px;
+    min-height: 500px;
+    padding-left:50px;
+    padding-top:50px;
+    border-radius: 30px;
+    margin:100px 0 0 300px;
+    background-color: rgb(153, 93, 208);
+}
+.Grid-Box , .ToDo-Grid-Box
+{
+display:grid;
+grid-template-columns:300px 200px 100px;
+row-gap:10px;
+column-gap: 30px;
+margin-bottom:10px ;
+
+
+}
+
+.name-box, .date-box
+{
+display:inline-block;
+font-family:arial;
+font-size:23px;
+
+}
+.name-input , .due-date-input
+{
+ font-size: 17px;
+ padding:5px; 
+}
+input{
+    border:none;
+    border-radius: 7px;
+}
+.add-button
+{
+padding-top:10px;
+padding-bottom:10px;
+background-color: aquamarine;
+border:none;
+border-radius:15px;
+cursor:pointer;
+}
+.add-button:hover
+{
+opacity:.7; 
+}
+.add-button:active
+{
+background-color: white;
+}
+.delete-button
+{
+background-color:black;
+color:white;
+border:none;
+border-radius:10px;
+cursor:pointer;
+}
+.delete-button:hover
+{
+opacity:.7;
+
+}
